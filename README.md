@@ -35,7 +35,7 @@ Automatically exports:
 .fig file of the figure
 .xlsx with particle‑level metrics + ensemble summary
 
-📂 Repository Structure (recommended)
+📂 Repository Structure 
 GLT-XML-Track-Analyzer/
 │
 ├── GLT_XML_TrackAnalyzer.m     # main script
@@ -52,7 +52,7 @@ GLT-XML-Track-Analyzer/
 🔧 Requirements
 
 MATLAB R2018b or later
-Excel write capability:
+Microsoft Excel 2018 or later:
 
 Windows: built‑in Excel or xlswrite
 macOS/Linux: writetable handles Excel output automatically
@@ -102,13 +102,6 @@ Sheet 1 — Particle Summary
 ColumnDescriptionParticle_IDTrack index from XMLMCC_Velocity (µm/s)Pre-pulse velocityMCC_Displacement (µm)Pre-pulse displacementAir_Pulse_Velocity (µm/s)Velocity during pulseAir_Pulse_Displacement (µm)Pulse displacementAir_Pulse_Angle (degrees)Direction of motionAir_Pulse_R_SquaredFit qualityRecoil_Velocity (µm/s)Velocity post‑pulseRecoil_Displacement (µm)Recovery displacementRecoil_Angle (degrees)Recovery directionNet_Displacement (µm)Overall displacement
 Sheet “Rsummary”
 Time (s), Mean_Displacement (µm), STDEV_Displacement (µm)
-
-🖼 Example Figures (optional placeholders)
-You can add actual images here later:
-figures/
- ├── example_polar_plot.png
- ├── example_radial_plot.png
- └── example_ensemble_mean.png
 
 🧪 Tested Data Sources
 
